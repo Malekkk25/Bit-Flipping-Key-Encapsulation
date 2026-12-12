@@ -1,0 +1,22 @@
+scheme,implementation,operation,median_microseconds
+toy ML-KEM-512 (k = 2),Python (NumPy),keygen,651.4500128105283
+toy ML-KEM-512 (k = 2),Python (NumPy),encaps,843.6999924015254
+toy ML-KEM-512 (k = 2),Python (NumPy),decaps,199.05000226572156
+toy ML-KEM-768 (k = 3),Python (NumPy),keygen,1196.6500023845583
+toy ML-KEM-768 (k = 3),Python (NumPy),encaps,1367.3000212293118
+toy ML-KEM-768 (k = 3),Python (NumPy),decaps,253.95001284778118
+"our BIKE, toy (r = 227)",Python (NumPy),keygen,1604.7999961301684
+"our BIKE, toy (r = 227)",Python (NumPy),encaps,160.4999997653067
+"our BIKE, toy (r = 227)",Python (NumPy),decaps,1294.7000213898718
+"our BIKE, real size (r = 12323)",Python (NumPy),keygen,3170452.3999942467
+"our BIKE, real size (r = 12323)",Python (NumPy),encaps,112749.999971129
+"our BIKE, real size (r = 12323)",Python (NumPy),decaps,746347.5000113249
+ML-KEM-512,C (liboqs),keygen,6.864
+ML-KEM-512,C (liboqs),encaps,8.328
+ML-KEM-512,C (liboqs),decaps,9.22
+ML-KEM-768,C (liboqs),keygen,10.337
+ML-KEM-768,C (liboqs),encaps,11.5595
+ML-KEM-768,C (liboqs),decaps,13.28
+BIKE-L1,C (liboqs),keygen,191.976
+BIKE-L1,C (liboqs),encaps,32.858
+BIKE-L1,C (liboqs),decaps,408.287
